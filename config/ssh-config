@@ -1,0 +1,4 @@
+# Add to ~/.ssh/config for studio-netbird
+Host studio-netbird
+    HostName 91.98.237.0
+    User root
